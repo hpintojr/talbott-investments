@@ -23,6 +23,24 @@
   },
   "replays": [
     {
+      "slug": "the-operator-test",
+      "label": "Replay · December 2, 2026",
+      "month": "December 2026",
+      "title": "The Operator Test: An Operator Analysis Framework",
+      "subtitle": "How a $2B Operator Gives Engineering Leaders Access to a 200-Unit Property",
+      "callout": "",
+      "about": "",
+      "cover": "/images/replays/the-operator-test.webp",
+      "flyer": "",
+      "video": "https://files.leadconnectorhq.com/file/6b1193040997e861a86950d0/the-operator-test-webinar.mp4",
+      "takeaways": [
+        "A good property does not eliminate operator risk.",
+        "Track record should be evaluated alongside process, alignment, transparency, and operating infrastructure.",
+        "Investor reporting and asset-management discipline matter after capital has been deployed.",
+        "The more passive the investor wants to be, the more important operator diligence becomes."
+      ]
+    },
+    {
       "slug": "from-rsus-to-real-assets",
       "label": "Replay · October 22, 2026",
       "month": "October 2026",

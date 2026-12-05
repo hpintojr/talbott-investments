@@ -313,7 +313,7 @@ const risePage = (pr) => {
   const place = `${city}, ${STATES[st] || st}`;
   const units = size.replace(' units', '');
   const m = site.riseMetrics[pr[6]] || {};
-  const metrics = [['Units', units], ['Acquired', m.acquired || year], ['Hold status', status], ['Purchase price', '$31,000,000'], ['Renovation budget', m.renovation || 'About $4.25M'], ['Loan to value', m.ltv || '68.3%'], ['Interest rate', 'Capped at 4.75% for 5 years'], ['Planned hold', '2 to 5 years']];
+  const metrics = [['Units', units], ['Acquired', m.acquired || year], ['Hold status', status], ['Purchase price', m.purchase || '$31,000,000'], ['Renovation budget', m.renovation || '$4,250,000'], ['Loan to value', m.ltv || '68.3%'], ['Interest rate', 'Capped at 4.75% for 5 years'], ['Planned hold', '2 to 5 years']];
   return [name, subpage('Property Profile', name, `A ${units} unit value add multifamily community in ${place}.`,
   section('Property Overview', `<div class="template-split">${pic(photo, name + ' photo')}<div><p class="eyebrow">${esc(type)} · ${esc(place)}</p>${p(['Built in 1988 and owned by the same family for about 25 years, the property had never had interior renovations. It was acquired at about a 20% discount to comparable sales, creating a full value add opportunity across every unit.'])}</div></div>`) +
   section('Key Metrics', `<table class="metric-table"><tbody>${metrics.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</tbody></table>`) +

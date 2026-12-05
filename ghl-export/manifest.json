@@ -53,28 +53,28 @@
   "path": "/portfolio/rise-avalon",
   "title": "Rise Avalon | Talbott Investments",
   "description": "",
-  "bytes": 10038
+  "bytes": 10042
  },
  {
   "name": "portfolio-rise-bluestone",
   "path": "/portfolio/rise-bluestone",
   "title": "Rise Bluestone | Talbott Investments",
   "description": "",
-  "bytes": 10041
+  "bytes": 10045
  },
  {
   "name": "portfolio-rise-sunridge",
   "path": "/portfolio/rise-sunridge",
   "title": "Rise Sunridge | Talbott Investments",
   "description": "",
-  "bytes": 10050
+  "bytes": 10048
  },
  {
   "name": "portfolio-rise-valley-heights",
   "path": "/portfolio/rise-valley-heights",
   "title": "Rise Valley Heights | Talbott Investments",
   "description": "",
-  "bytes": 10042
+  "bytes": 10046
  },
  {
   "name": "privacy-policy",
@@ -95,7 +95,7 @@
   "path": "/strategy",
   "title": "Strategy | Talbott Investments",
   "description": "",
-  "bytes": 16520
+  "bytes": 16526
  },
  {
   "name": "terms-of-use",
@@ -130,7 +130,7 @@
   "path": "/webinars",
   "title": "Investor Briefings | Talbott Investments",
   "description": "",
-  "bytes": 13578
+  "bytes": 14184
  },
  {
   "name": "webinars-register",
@@ -187,6 +187,13 @@
   "title": "From RSUs to Real Assets | Talbott Investments",
   "description": "",
   "bytes": 9136
+ },
+ {
+  "name": "webinars-replay-the-operator-test",
+  "path": "/webinars/replay/the-operator-test",
+  "title": "The Operator Test: An Operator Analysis Framework | Talbott Investments",
+  "description": "",
+  "bytes": 9144
  },
  {
   "name": "webinars-replay-the-second-engine",

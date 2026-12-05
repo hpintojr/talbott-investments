@@ -50,7 +50,7 @@ export const site = {
     // Strategy page (Yohannes Nov 27 "Strategy Page Updates"): Rise Avalon photo, desk review photo,
     // and Sun Belt map, all from his email attachments.
     strategyFocusImage: '/images/strategy/rise-avalon-photo.webp',
-    targetMarketsMap: '/images/strategy/sunbelt-map.svg',
+    targetMarketsMap: '/images/strategy/sunbelt-map-dec4.webp',
     strategyDealImage: '/images/strategy/investment-review.webp',
     // One unique hero per nav page (all 2880px, recolored blue)
     pageHeroes: {
@@ -130,10 +130,10 @@ export const site = {
 
   // Rise detail pages (Yohannes Nov 25): per-deal Key Metrics. Other rows stay on the Sunridge copy.
   riseMetrics: {
-    'rise-sunridge': { acquired: 'May 2025', renovation: 'About $4.25M', ltv: '68.3%' },
-    'rise-bluestone': { acquired: 'May 2026', renovation: '$3.46M', ltv: '68.2%' },
-    'rise-valley-heights': { acquired: 'Mar 2026', renovation: '$4.59M', ltv: '70.0%' },
-    'rise-avalon': { acquired: 'Dec 2025', renovation: '$4.90M', ltv: '70.0%' },
+    'rise-sunridge': { acquired: 'May 2025', purchase: '$31,000,000', renovation: '$4,250,000', ltv: '68.3%' },
+    'rise-bluestone': { acquired: 'May 2026', purchase: '$40,300,000', renovation: '$3,457,000', ltv: '68.2%' },
+    'rise-valley-heights': { acquired: 'Mar 2026', purchase: '$33,800,000', renovation: '$4,585,000', ltv: '70.0%' },
+    'rise-avalon': { acquired: 'Dec 2025', purchase: '$41,000,000', renovation: '$4,898,000', ltv: '70.0%' },
   },
 
   // Talbott's GHL Resources blog (blog815585), newest first. Cards link to the live posts.
